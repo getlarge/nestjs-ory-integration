@@ -1,5 +1,8 @@
 # keto-client-wrapper
 
+> [!IMPORTANT]
+> This package moved to [getlarge/nestjs-tools](https://github.com/getlarge/nestjs-tools/tree/main/packages/keto-client-wrapper).
+
 [![npm][npm-image]][npm-url]
 
 [npm-image]: https://img.shields.io/npm/v/@getlarge/keto-client-wrapper.svg?style=flat
