@@ -1,5 +1,8 @@
 # keto-client-wrapper
 
+> [!IMPORTANT]
+> This package moved to [getlarge/nestjs-tools](https://github.com/getlarge/nestjs-tools/tree/main/packages/keto-client-wrapper).
+
 [![npm][npm-image]][npm-url]
 
 [npm-image]: https://img.shields.io/npm/v/@getlarge/keto-client-wrapper.svg?style=flat
@@ -53,7 +56,7 @@ import { Injectable } from '@nestjs/common';
 @Injectable()
 export class YourService {
   constructor(
-    private readonly oryRelationshipsService: OryRelationshipsService
+    private readonly oryRelationshipsService: OryRelationshipsService,
   ) {}
 }
 ```
@@ -86,7 +89,7 @@ export class YourController {
         Logger.log('relationTuple', relationTuple);
         Logger.log('isPermitted', isPermitted);
       },
-    })
+    }),
   )
   @Get()
   getArticles() {

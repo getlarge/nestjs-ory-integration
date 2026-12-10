@@ -1,5 +1,8 @@
 # base-client-wrapper
 
+> [!IMPORTANT]
+> This package moved to [getlarge/nestjs-tools](https://github.com/getlarge/nestjs-tools/tree/main/packages/base-client-wrapper).
+
 This library was generated with [Nx](https://nx.dev).
 
 ## Building

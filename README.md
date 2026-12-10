@@ -4,6 +4,12 @@
 
 # NestJS Ory Integration
 
+<!-- prettier-ignore -->
+> [!IMPORTANT]
+> **This repository has moved to [getlarge/nestjs-tools](https://github.com/getlarge/nestjs-tools).**
+> All packages, their full git history and release tags now live there, and new versions are only published from that repository.
+> Please open issues and pull requests in [nestjs-tools](https://github.com/getlarge/nestjs-tools).
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![CI](https://github.com/getlarge/nestjs-ory-integration/actions/workflows/ci.yaml/badge.svg?branch=main&event=push)](https://github.com/getlarge/nestjs-ory-integration/actions/workflows/ci.yaml)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=getlarge_nestjs-ory-integration&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=getlarge_nestjs-ory-integration)

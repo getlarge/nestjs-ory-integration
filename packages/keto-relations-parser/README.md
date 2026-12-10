@@ -1,5 +1,8 @@
 # keto-relations-parser
 
+> [!IMPORTANT]
+> This package moved to [getlarge/nestjs-tools](https://github.com/getlarge/nestjs-tools/tree/main/packages/keto-relations-parser).
+
 [![npm][npm-image]][npm-url]
 
 [npm-image]: https://img.shields.io/npm/v/@getlarge/keto-relations-parser.svg?style=flat
@@ -85,7 +88,7 @@ Parse a string to a RelationTuple object:
 import { RelationTupleBuilder } from '@getlarge/keto-relations-parser';
 
 const relationTuple = RelationTupleBuilder.fromString(
-  'Project:123#owners@User:321'
+  'Project:123#owners@User:321',
 );
 ```
 

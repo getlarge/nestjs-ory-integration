@@ -1,5 +1,8 @@
 # kratos-client-wrapper
 
+> [!IMPORTANT]
+> This package moved to [getlarge/nestjs-tools](https://github.com/getlarge/nestjs-tools/tree/main/packages/kratos-client-wrapper).
+
 [![npm][npm-image]][npm-url]
 
 [npm-image]: https://img.shields.io/npm/v/@getlarge/kratos-client-wrapper.svg?style=flat
@@ -79,7 +82,7 @@ export class YourController {
           .switchToHttp()
           .getRequest()
           ?.headers?.authorization?.replace('Bearer ', ''),
-    })
+    }),
   )
   @Get()
   async get() {
