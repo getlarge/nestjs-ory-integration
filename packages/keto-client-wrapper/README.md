@@ -56,7 +56,7 @@ import { Injectable } from '@nestjs/common';
 @Injectable()
 export class YourService {
   constructor(
-    private readonly oryRelationshipsService: OryRelationshipsService
+    private readonly oryRelationshipsService: OryRelationshipsService,
   ) {}
 }
 ```
@@ -89,7 +89,7 @@ export class YourController {
         Logger.log('relationTuple', relationTuple);
         Logger.log('isPermitted', isPermitted);
       },
-    })
+    }),
   )
   @Get()
   getArticles() {

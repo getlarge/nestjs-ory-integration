@@ -94,7 +94,7 @@ export class YourController {
           .switchToHttp()
           .getRequest()
           ?.headers?.authorization?.replace('Bearer ', ''),
-    })
+    }),
   )
   @Get()
   async get() {

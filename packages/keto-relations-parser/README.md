@@ -88,7 +88,7 @@ Parse a string to a RelationTuple object:
 import { RelationTupleBuilder } from '@getlarge/keto-relations-parser';
 
 const relationTuple = RelationTupleBuilder.fromString(
-  'Project:123#owners@User:321'
+  'Project:123#owners@User:321',
 );
 ```
 

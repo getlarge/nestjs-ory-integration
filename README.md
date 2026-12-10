@@ -4,6 +4,7 @@
 
 # NestJS Ory Integration
 
+<!-- prettier-ignore -->
 > [!IMPORTANT]
 > **This repository has moved to [getlarge/nestjs-tools](https://github.com/getlarge/nestjs-tools).**
 > All packages, their full git history and release tags now live there, and new versions are only published from that repository.
